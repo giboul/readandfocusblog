@@ -1,5 +1,6 @@
--- Pandoc filter for the web pages: gives the template (pandoc/page.html) what
--- is not in the page's own front matter, mainly the lists under its text.
+-- Pandoc filter for the web pages: gives the templates (pandoc/home.html,
+-- session.html, article.html) what is not in the page's own front matter,
+-- mainly the lists under its text.
 
 local site = "Reading and focus groups"
 local stringify = pandoc.utils.stringify

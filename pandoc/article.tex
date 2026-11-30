@@ -27,8 +27,10 @@ $if(graphics)$
 \makeatletter
 \def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
 \def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
-\def\fps@figure{htbp}
 \makeatother
+% Figures stay exactly where the text has them
+\usepackage{float}
+\floatplacement{figure}{H}
 \setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
 $endif$
 $if(strikeout)$
@@ -45,13 +47,13 @@ $endif$
 
 % The typeface of the site: Linux Libertine (OpenType), with Biolinum as sans serif
 \usepackage{libertine}
-% The decorated initial that opens every article: pandoc/lettrine.lua
-% writes \lettrine{R}{egarding} around its first word.
+% The decorated initial that opens every article and each of its main sections:
+% pandoc/lettrine.lua writes \lettrine{R}{egarding} around their first word.
 \usepackage{lettrine}
 \input{Romantik.fd}
 \renewcommand{\LettrineFontHook}{\usefont{U}{Romantik}{xl}{n}}
 \setcounter{DefaultLines}{3}
-% The filter calls this after that first paragraph: one shorter than its
+% The filter calls this after such a paragraph: one shorter than its
 % initial is padded with empty lines, or the initial would run into what follows.
 \newcommand{\lettrinepad}{%
   \ifnum\prevgraf<\value{DefaultLines}%

@@ -1,5 +1,5 @@
 ---
-title: The European Code of Conduct for Research Integrity
+title: Extract from _“The European Code of Conduct for Research Integrity”_
 author: ALLEA
 date: 2023
 source: https://allea.org/code-of-conduct/

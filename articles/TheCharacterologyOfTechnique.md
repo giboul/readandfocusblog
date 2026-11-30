@@ -2,11 +2,10 @@
 title: The characterology of technique
 author: Jacques Ellul
 date: 1954
+source: https://voidnetwork.gr/wp-content/uploads/2021/09/The-Technological-Society-Jacques-Ellul.pdf
 ---
 
-## Chapter 2. The characterology of technique
-
-### Automatism of Technical Choice.
+## Automatism of Technical Choice.
 
 ‘The one best way”: so runs the formula to which our technique corresponds. When everything has been measured and calculated mathematically so that the method which has been decided upon is satisfactory from the rational point of view, and when, from the practical point of view, the method if manifestly the most efficient of all those hitherto employed or those in competition with it, then the technical movement becomes self-directing. I call the process automatism.
 
@@ -30,7 +29,7 @@ From the point of view which most interests modern man, that of yield, every tec
 
 (…)
 
-### Self-augmentation.
+## Self-augmentation.
 
 The self-augmentation of technique also has two aspects. At the present time, technique has arrived at such a point in its evolution that it is being transformed and is progressing almost without decisive intervention by man. Modern men are so enthusiastic about technique, so assured of its superiority, so immersed in the technical milieu, that without exception they are oriented toward technical progress. They all work at it, and in every profession or trade everyone seeks to introduce technical improvement. Essentially, technique progresses as a result of this common effort Technical progress and common human effort come to the same thing. (…)
 
@@ -40,7 +39,7 @@ and a half. Apparently this is a self-generating process: technique engenders it
 
 (…)
 
-### The autonomy of technique.
+## The autonomy of technique.
 
 (…) The autonomy of technique must be examined in different perspectives on the basis of the different spheres in relation to which it has this characteristic. First, technique is autonomous with respect to economics and politics. We have already seen that, at the present, neither economic nor political evolution conditions technical progress. Its progress is likewise independent of the social situation. The converse is actually the case, a point I shall develop at length. Technique elicits and conditions social, political, and economic change. It is the prime mover of all the rest, in spite of any appearance to the contrary and in spite of human pride, which pretends that man’s philosophical theories are still determining influences and man’s political regimes decisive factors in technical evolution. External necessities no longer determine technique.
 

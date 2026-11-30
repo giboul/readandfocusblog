@@ -5,6 +5,8 @@ date: 26.06.2026
 source: https://www.nature.com/articles/d41586-025-01965-5.pdf
 ---
 
+### Notes
+
 Computer vision is the act of interpreting and extracting meaning from images or video, mimicing human vision with a computer.
 
 Computer vision has applications ranging from spotting cancer cells in medical images to mapping land use in satellite photos. It’s use for identifying human and human’s ‘suspicious’ behaviour is increasing. Some moral concerns related to this technology are:

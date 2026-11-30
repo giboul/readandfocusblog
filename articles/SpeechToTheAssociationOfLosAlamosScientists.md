@@ -1,5 +1,5 @@
 ---
-title: Speech to the Association of Los Alamos Scientists
+title: Extract from _“Speech to the Association of Los Alamos Scientists”_
 author: J. Robbert Oppenheimer
 date: 1945
 source: https://www.atomicarchive.com/resources/documents/manhattan-project/oppenheimer-farewell.html

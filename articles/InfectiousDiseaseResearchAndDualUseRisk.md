@@ -5,6 +5,8 @@ date: April 2006
 source: https://journalofethics.ama-assn.org/sites/joedb/files/2018-06/pfor1-0604.pdf
 ---
 
+### Notes
+
 Concern: research meant to protect the public from dangerous pathogens can also produce knowledge, materials, or methods that could be misused for bioterrorism.
 
 After the 2001 anthrax attacks, the United States increased the funding for research on dangerous infectious agents. These “select agents” include pathogens such as anthrax, Ebola, Marburg, yellow fever, avian influenza, pox viruses, Japanese encephalitis virus, and botulinum neurotoxins. The factual premise is that these agents are dangerous whether they arise naturally, accidentally, or through deliberate release.
