@@ -20,7 +20,7 @@ moderators: Jonas and Prunelle
 
 Starting from a set of three documents (a diagram about the innovation ecosystem, a description of the Swiss governance of scientific research, and a table describing the evolution of the share of research funding among different stakeholders), we observe that the governance of science is highly intertwined among small and large companies, universities, and public institutions. But what is the impact of this system on research in different fields? And how does it impact society as a whole?
 
-# Discussion
+## Discussion
 
 In this discussion part, we mainly looked more closely at the graphs and schematics. We discussed how the percentage of GDP spent on research can be interpreted and where connections between stakeholders are missing.
 
