@@ -1,9 +1,11 @@
 # Builds the blog with pandoc (and LaTeX for the PDFs).
 #
-#   make         build the site into public/
-#   make html    the same without the PDFs (no LaTeX needed)
-#   make serve   build, serve on http://localhost:8080 and rebuild when a file changes
-#   make clean   delete public/
+#   make           build the site into public/
+#   make html      only the web pages (no LaTeX needed)
+#   make pdf       only the PDFs that are out of date
+#   make -B pdf    recompile all the PDFs
+#   make serve     build, serve on http://localhost:8080 and rebuild when a file changes
+#   make clean     delete public/
 #
 # Foo.md becomes Foo.html and Foo.pdf, README.md is the home page,
 # and files starting with "_" are not published.
@@ -16,26 +18,25 @@ html := $(OUT)/index.html $(patsubst %.md,$(OUT)/%.html,$(articles) $(sessions))
 pdf := $(patsubst %.md,$(OUT)/%.pdf,$(articles))
 static := $(addprefix $(OUT)/,style.css $(wildcard fonts/*))
 
-all: html $(pdf)
+all: html pdf
 html: $(html) $(static)
+pdf: $(pdf)
 
-# Each kind of page has its template: pandoc/home.html, session.html and article.html, which include
-# the parts they want among head.html, header.html, lists.html and footer.html. pandoc/site.lua writes their lists of sessions and articles.
-PAGE = @mkdir -p $(@D); pandoc $< --output=$@ --from=markdown-implicit_figures-smart --lua-filter=pandoc/site.lua --template=pandoc/
+PANDOC = @mkdir -p $(@D); pandoc $< --output=$@
+HTML = $(PANDOC) --from=markdown-implicit_figures-smart --lua-filter=pandoc/site.lua
+
+# Web pages. Each kind has its template, and pandoc/site.lua writes the lists of sessions and articles.
 $(OUT)/index.html: README.md
-	$(PAGE)home.html
+	$(HTML) --template=pandoc/home.html
 $(OUT)/sessions/%.html: sessions/%.md
-	$(PAGE)session.html
+	$(HTML) --template=pandoc/session.html
 $(OUT)/articles/%.html: articles/%.md
-	$(PAGE)article.html
+	$(HTML) --template=pandoc/article.html
 # Pages list each other, so a change to any of them rebuilds them all.
 $(html): $(articles) $(sessions) $(wildcard pandoc/*.html) pandoc/site.lua
 
-# Every article page links to a PDF of itself, written next to it (Foo.html, Foo.pdf).
-# pandoc/lettrine.lua decorates the initial of the first paragraph of the article and of each main section;
-# the title is the only level 1 heading, as on the web page.
 $(OUT)/%.pdf: %.md pandoc/article.tex pandoc/lettrine.lua
-	@mkdir -p $(@D); pandoc $< --output=$@ --pdf-engine=xelatex --template=pandoc/article.tex --lua-filter=pandoc/lettrine.lua --shift-heading-level-by=-1
+	$(PANDOC) --pdf-engine=xelatex --template=pandoc/article.tex --lua-filter=pandoc/lettrine.lua --shift-heading-level-by=-1
 
 $(OUT)/%: %
 	@mkdir -p $(@D); cp $< $@
@@ -47,4 +48,4 @@ serve: all
 clean:
 	rm -rf $(OUT)
 
-.PHONY: all html serve clean
+.PHONY: all html pdf serve clean
