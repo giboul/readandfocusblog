@@ -1,0 +1,10 @@
+    $for(lists)$
+
+    <h2>$it.heading$</h2>
+    <ul class="list">
+      $for(it.items)$
+      <li>$if(it.url)$<a href="$it.url$">$it.title$</a>$else$$it.title$$endif$ <span class="meta">$it.byline$</span>
+      </li>
+      $endfor$
+    </ul>
+    $endfor$

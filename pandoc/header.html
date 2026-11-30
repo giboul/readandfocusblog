@@ -1,0 +1,16 @@
+  <header>
+    $if(root)$<a href="$root$index.html">$site$</a>$else$<span></span>$endif$
+    <button class="theme-toggle" type="button" aria-label="Switch between light and dark mode" title="Light / dark">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+        <path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"></path>
+      </svg>
+    </button>
+  </header>
+  <script>
+    document.querySelector(".theme-toggle").addEventListener("click", function () {
+      var root = document.documentElement;
+      var dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) { }
+    });
+  </script>
