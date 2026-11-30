@@ -5,9 +5,11 @@ date: August 11, 2018
 source: https://unevenearth.org/2018/08/the-social-ideology-of-the-motorcar/
 ---
 
-## This 1973 essay on how cars have taken over our cities remains as relevant as ever
+This 1973 essay on how cars have taken over our cities remains as relevant as ever
+
 ![Image: [Stuart Richards](https://www.flickr.com/photos/left-hand/1374893862/in/photolist-36uG3A-asNS7C-32bCi-cAAEmQ-cABaX3-sjfD59-4bMDLh-rX1VG-96kfdR-cAB69Q-enVWM-meLARw-cABihf-hLqh84-cABc1G-cAAFy3-4yCimR-cABfuw-cABeah-8wUqea-cABosm-cAAurY-cAAtGy-cAAvTS-8wUpur-cABk95-5Ds54t-69Mqxo-cABjfN-69He8t-cAAnBf-cAAGGQ-4tGBbH-8qJRmi-8vqrFr-cAAHhb-dbjio9-cAAyc3-dWUFFm-aEggU-cAAwJq-cAB4tU-66bMEw-cAABAY-dHSMR4-cAAmUw-cAAs5L-cAAyRj-cABzcU-7txTDF)](https://unevenearth.org/wp-content/uploads/2018/08/1374893862_2ea2ea7cfb_o-1024x680.jpg)
 
+> 
 
 The worst thing about cars is that they are like castles or villas by the sea: luxury goods invented for the exclusive pleasure of a very rich minority, and which in conception and nature were never intended for the people. Unlike the vacuum cleaner, the radio, or the bicycle, which retain their use value when everyone has one, the car, like a villa by the sea, is only desirable and useful insofar as the masses don’t have one. That is how in both conception and original purpose the car is a luxury good. And the essence of luxury is that it cannot be democratized. If everyone can have luxury, no one gets any advantages from it. On the contrary, everyone diddles, cheats, and frustrates everyone else, and is diddled, cheated, and frustrated in return.
 This is pretty much common knowledge in the case of the seaside villas. No politico has yet dared to claim that to democratize the right to vacation would mean a villa with private beach for every family. Everyone understands that if each of 13 or 14 million families were to use only 10 meters of the coast, it would take 140,000km of beach in order for all of them to have their share! To give everyone his or her share would be to cut up the beaches in such little strips—or to squeeze the villas so tightly together—that their use value would be nil and their advantage over a hotel complex would disappear. In short, democratization of access to the beaches point to only one solution—the collectivist one. And this solution is necessarily at war with the luxury of the private beach, which is a privilege that a small minority takes as their right at the expense of all.

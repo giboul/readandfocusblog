@@ -69,7 +69,7 @@ function Meta(meta)
     local sessions = pages("sessions")
     table.sort(sessions, function(a, b) return a.date > b.date end) -- latest first
     table.sort(articles, function(a, b) return stringify(a.title):lower() < stringify(b.title):lower() end)
-    meta.lists = { { heading = "Sessions", items = sessions }, { heading = "All articles", items = articles } }
+    meta.lists = { { heading = "Sessions", items = sessions }, { heading = "All reading material", items = articles } }
   end
 
   for i = #(meta.lists or {}), 1, -1 do -- no heading without a list

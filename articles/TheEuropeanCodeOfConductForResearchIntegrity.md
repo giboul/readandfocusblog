@@ -5,7 +5,9 @@ date: 2023
 source: https://allea.org/code-of-conduct/
 ---
 
-“Good research practices are based on fundamental principles of research integrity. They guide individuals, institutions, and organisations in their work as well as in their engagement with the practical, ethical, and intellectual challenges inherent in research. These principles include:
+> 
+
+Good research practices are based on fundamental principles of research integrity. They guide individuals, institutions, and organisations in their work as well as in their engagement with the practical, ethical, and intellectual challenges inherent in research. These principles include:
 
 - Reliability in ensuring the quality of research, reflected in the design, methodology, analysis, and use of resources.
 - Honesty in developing, undertaking, reviewing, reporting, and communicating research in a transparent, fair, full, and unbiased way.
@@ -25,4 +27,4 @@ Research misconduct is traditionally defined as fabrication, falsification, or p
 - Withholding research data or results without justification.
 - Chopping up research results with the specific aim of increasing the number of research publications (‘salami publications’).
 - Citing selectively or inaccurately.
-- Expanding unnecessarily the bibliography of a study to please editors, reviewers, or colleagues, or to manipulate bibliographic data.”
+- Expanding unnecessarily the bibliography of a study to please editors, reviewers, or colleagues, or to manipulate bibliographic data.

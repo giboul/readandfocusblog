@@ -6,6 +6,8 @@ source: https://www.maphilosophie.fr/voir_un_texte.php?$cle=L%27%3Ci%3EHomo+fabe
 translator: Axel Giboulot
 ---
 
+> 
+
 Regarding human intelligence,
 we have not sufficiently noticed that mechanical invention was originally at its core,
 that our social life revolves around the manufacture and use of artificial tools to this day,

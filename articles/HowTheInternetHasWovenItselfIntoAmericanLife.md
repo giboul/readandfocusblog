@@ -5,6 +5,8 @@ source: https://www.pewresearch.org/internet/2014/02/27/part-1-how-the-internet-
 date: February 27, 2014
 ---
 
+> 
+
 In possibly the first survey of its kind, in 1983, polling firm Louis Harris & Associates asked U.S. adults if they had a personal computer at home and, if so, if they used it to transmit information over telephone lines. Just 10% of adults said they had a home computer and, of those, 14% said they used a modem to send and receive information. The resulting estimate was that 1.4% of U.S. adults used the internet.
 
 Personal computer owners were then asked, “Would your being able to send and receive messages from other people…on your own home computer be very useful to you personally?” Some 23% of the computer owners said it would be very useful, 31% said it would be somewhat useful, and 45% of those early computer users said it would not be very useful. And 74% of computer owners agreed with the statement, “The trouble with purchasing and bill-paying by computer is that it will be too easy to buy too many things that aren’t in the family budget.”
@@ -17,7 +19,10 @@ Within a year, the Pew Research Center fielded its first question about computer
 
 But counting the number of computer users was not going to cut it among people who took the internet’s potential seriously.
 
-In 1994, Donna Hoffman and Thomas Novak, professors at the Owen Graduate School of Management at Vanderbilt University, wrote, “Current approaches to estimating the number of users of the internet are akin to estimating the number of people in the U.S. by sampling the number of buildings, without regard to their function or contents. We propose a completely different way—rather than inferring the number of users by counting and sampling machines, sample the users themselves.”
+<!-- In 1994, Donna Hoffman and Thomas Novak, professors at the Owen Graduate School of Management at Vanderbilt University, wrote, “Current approaches to estimating the number of users of the internet are akin to estimating the number of people in the U.S. by sampling the number of buildings, without regard to their function or contents. We propose a completely different way—rather than inferring the number of users by counting and sampling machines, sample the users themselves.” -->
+
+> Current approaches to estimating the number of users of the internet are akin to estimating the number of people in the U.S. by sampling the number of buildings, without regard to their function or contents. We propose a completely different way—rather than inferring the number of users by counting and sampling machines, sample the users themselves.
+> [Donna Hoffman and Thomas Novak, 1994]{.author}
 
 ## The computer connection
 

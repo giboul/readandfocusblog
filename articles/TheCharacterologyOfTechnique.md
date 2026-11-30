@@ -5,6 +5,8 @@ date: 1954
 source: https://voidnetwork.gr/wp-content/uploads/2021/09/The-Technological-Society-Jacques-Ellul.pdf
 ---
 
+> 
+
 ## Automatism of Technical Choice.
 
 ‘The one best way”: so runs the formula to which our technique corresponds. When everything has been measured and calculated mathematically so that the method which has been decided upon is satisfactory from the rational point of view, and when, from the practical point of view, the method if manifestly the most efficient of all those hitherto employed or those in competition with it, then the technical movement becomes self-directing. I call the process automatism.

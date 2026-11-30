@@ -9,6 +9,8 @@ source: https://www.amazon.ca/Feminism-Pressure-Politics-Angela-Miles/dp/0921689
 
 Margaret Benston has a Ph. D. in Theoretical Chemistry specializing in Quantum Mechanics. She has a Joint Appointment in the Depts. of Computer Science and Women's Studies at Simon Fraser University in Vancouver and has been active in the women's movement for 14 years. Her publications include "The Political Economy of Women's Liberation," ground-breaking feminist theory that has since been widely translated. She is an active member of the Service, Office and Retail Workers Union of Canada and the Euphoniously Feminist Non-Performing Quintet, a group that teaches feminist, labour and anti-war songs to anyone willing to listen. She has an abiding ambition to develop a winter-hardy avocado which will grow in B.C. 
 
+> 
+
 ## Introduction
 
 Feminist analysis is committed to finding answers to important questions about the world and to a development of the best tools possible to arrive at those answers. The growth of feminist theory and scholarship has meant an examination of the basic assumptions of disciplines such as history, economics, literary criticism and the social sciences. Whatever the critique whatever the discipline, however, there is an underlying assumption of the value of "rationality" as the basis for the analysis. It was inevitable, then, that science and the methodology of science could come under feminist scrutiny since the methodology of present science^1^ is widely regarded as the model for rational thought. 

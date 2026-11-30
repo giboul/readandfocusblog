@@ -119,6 +119,13 @@ main {
   flex: 1;
 }
 
+/* Justified text; hyphenation keeps the word spacing even */
+main p {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
 footer {
   margin-top: 64px;
   padding: 20px 0 32px;
@@ -186,9 +193,57 @@ img {
 
 blockquote {
   margin: 1.5em 0;
+  padding: 0.1em 0 0.1em 2.6em;
+  position: relative;
+  color: var(--text);
+  font-style: italic;
+}
+
+/* Decorative opening quotation mark */
+blockquote::before {
+  content: "\201C";
+  position: absolute;
+  left: 0;
+  top: -0.08em;
+  font-size: 4em;
+  line-height: 1;
+  font-style: normal;
+  color: var(--accent);
+  opacity: 0.55;
+  pointer-events: none;
+  user-select: none;
+}
+
+blockquote > :first-child {
+  margin-top: 0;
+}
+
+blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+/* Author of a quote: [Name]{.author} as the last paragraph of the quote */
+blockquote .author {
+  display: block;
+  margin-top: 0.6em;
+  font-style: normal;
+  font-size: 0.9em;
+  text-align: right;
+  color: var(--muted);
+}
+
+blockquote .author::before {
+  content: "\2014\00A0";
+}
+
+/* Nested quotes keep the indent but not a second mark */
+blockquote blockquote::before {
+  content: none;
+}
+
+blockquote blockquote {
   padding-left: 1em;
   border-left: 2px solid var(--line);
-  color: var(--muted);
 }
 
 hr {
