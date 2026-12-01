@@ -6,7 +6,7 @@ place: Davos, Switzerland
 source: https://www.eff.org/cyberspace-independence
 ---
 
->
+<quote>
 
 Governments of the Industrial World, you weary giants of flesh and steel, I come from Cyberspace, the new home of Mind. On behalf of the future, I ask you of the past to leave us alone. You are not welcome among us. You have no sovereignty where we gather.
 
@@ -39,3 +39,5 @@ Your increasingly obsolete information industries would perpetuate themselves by
 These increasingly hostile and colonial measures place us in the same position as those previous lovers of freedom and self-determination who had to reject the authorities of distant, uninformed powers. We must declare our virtual selves immune to your sovereignty, even as we continue to consent to your rule over our bodies. We will spread ourselves across the Planet so that no one can arrest our thoughts.
 
 We will create a civilization of the Mind in Cyberspace. May it be more humane and fair than the world your governments have made before.
+
+<endquote>

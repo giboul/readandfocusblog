@@ -5,7 +5,7 @@ source: https://www.pewresearch.org/internet/2014/02/27/part-1-how-the-internet-
 date: February 27, 2014
 ---
 
-> 
+<quote>
 
 In possibly the first survey of its kind, in 1983, polling firm Louis Harris & Associates asked U.S. adults if they had a personal computer at home and, if so, if they used it to transmit information over telephone lines. Just 10% of adults said they had a home computer and, of those, 14% said they used a modem to send and receive information. The resulting estimate was that 1.4% of U.S. adults used the internet.
 
@@ -77,3 +77,5 @@ The rise of mobile device use represents the biggest shift in access over the pa
 All of this data covers the mechanics of the internet’s spread— the _how_ of access—but it doesn’t address _why_ people flocked online.
 
 Is it because they could access a seemingly limitless amount of information? Is it because they could communicate, in real time, with friends and family across the globe? Is it because they could share their deep expertise in a subject? Is it because they really liked that cute boy and wanted to know if he is single? Like the parable of the blind men describing an elephant—one feels the leg and says it is like a pillar, another feels the tail and says it is like a rope—people’s experiences of the internet are highly subjective. Instead of guessing at why people were drawn to it, or were required to start using it, we asked people to assess the role of the internet in their lives more generally.
+
+<endquote>

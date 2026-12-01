@@ -9,7 +9,7 @@ source: https://www.amazon.ca/Feminism-Pressure-Politics-Angela-Miles/dp/0921689
 
 Margaret Benston has a Ph. D. in Theoretical Chemistry specializing in Quantum Mechanics. She has a Joint Appointment in the Depts. of Computer Science and Women's Studies at Simon Fraser University in Vancouver and has been active in the women's movement for 14 years. Her publications include "The Political Economy of Women's Liberation," ground-breaking feminist theory that has since been widely translated. She is an active member of the Service, Office and Retail Workers Union of Canada and the Euphoniously Feminist Non-Performing Quintet, a group that teaches feminist, labour and anti-war songs to anyone willing to listen. She has an abiding ambition to develop a winter-hardy avocado which will grow in B.C. 
 
-> 
+<quote>
 
 ## Introduction
 
@@ -146,6 +146,8 @@ We cannot afford to give up the struggle to understand and to come to terms with
 The distortions and limitations of present science arise out of its social context. Science clearly shows its origins in a hierarchical, class-based society, and, more than that, just as clearly shows the marks of its origin and practice as a male enterprise. The claim that science is value-free, objective and purely rational is ideology and not reality. 
 
 The task that seems of primary importance-for women and men-is to convert science from what it is today, a social institution with a conservative function and a defensive stand, into a liberating and healthy activity. Science needs a soul which would show respect and love for its subjects of study and would stress harmony and communication with the rest of the universe. When science fulfills its potential and becomes a tool for human liberation, we will not have to worry about women "fitting" into it because we will probably be at the forefront of that "new" science. 
+
+<endquote>
 
 ## References
 

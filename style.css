@@ -26,7 +26,6 @@
   font-display: swap;
 }
 
-/* Colours: change these to restyle the whole site */
 :root {
   --bg: #f8f6f0;
   --text: #1e2622;
@@ -76,7 +75,6 @@ body {
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
-  /* main grows, so the footer sits at the bottom on short pages */
   width: min(100% - 32px, 720px);
   background: var(--bg);
   color: var(--text);
@@ -119,7 +117,6 @@ main {
   flex: 1;
 }
 
-/* Justified text; hyphenation keeps the word spacing even */
 main p {
   text-align: justify;
   hyphens: auto;
@@ -191,20 +188,21 @@ img {
   border-radius: 10px;
 }
 
-blockquote {
-  margin: 1.5em 0;
-  padding: 0.1em 0 0.1em 2.6em;
-  position: relative;
-  color: var(--text);
-  font-style: italic;
+quote,
+endquote {
+  display: block;
+  height: 1.7em;
 }
 
-/* Decorative opening quotation mark */
-blockquote::before {
+endquote {
+  text-align: right;
+}
+
+quote::before,
+endquote::before,
+blockquote::before,
+blockquote::after {
   content: "\201C";
-  position: absolute;
-  left: 0;
-  top: -0.08em;
   font-size: 4em;
   line-height: 1;
   font-style: normal;
@@ -214,11 +212,41 @@ blockquote::before {
   user-select: none;
 }
 
-blockquote > :first-child {
+endquote::before,
+blockquote::after {
+  content: "\201D";
+}
+
+blockquote {
+  margin: 1.5em 0;
+  padding: 0.1em 2.6em;
+  position: relative;
+  color: var(--text);
+  font-style: italic;
+}
+
+blockquote::before {
+  position: absolute;
+  left: 0;
+  top: -0.08em;
+}
+
+blockquote::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  height: 0.4em;
+}
+
+blockquote:has(.author)::after {
+  bottom: 0.51em;
+}
+
+blockquote> :first-child {
   margin-top: 0;
 }
 
-blockquote > :last-child {
+blockquote> :last-child {
   margin-bottom: 0;
 }
 
@@ -236,13 +264,14 @@ blockquote .author::before {
   content: "\2014\00A0";
 }
 
-/* Nested quotes keep the indent but not a second mark */
-blockquote blockquote::before {
+/* Nested quotes keep the indent but not a second pair of marks */
+blockquote blockquote::before,
+blockquote blockquote::after {
   content: none;
 }
 
 blockquote blockquote {
-  padding-left: 1em;
+  padding: 0 0 0 1em;
   border-left: 2px solid var(--line);
 }
 

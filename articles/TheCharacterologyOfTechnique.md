@@ -5,7 +5,7 @@ date: 1954
 source: https://voidnetwork.gr/wp-content/uploads/2021/09/The-Technological-Society-Jacques-Ellul.pdf
 ---
 
-> 
+<quote>
 
 ## Automatism of Technical Choice.
 
@@ -49,4 +49,4 @@ and a half. Apparently this is a self-generating process: technique engenders it
 
 To go one step further, technical autonomy is apparent in respect to morality and spiritual values. Technique tolerates no judgment from without and accepts no limitation. It is by virtue of technique rather than science that the great principle has become established: chacun chez soi. Morality judges moral problems; as far as technical problems are concerned, it has nothing to say. Only technical criteria are relevant. Technique, in sitting in judgment on itself, is clearly freed from this principal obstacle to human action.(Whether the obstacle is valid is not the question here. For the moment we merely record that it is an obstacle.) Thus, technique theoretically and systematically assures to itself that liberty which it has been able to win practically. Since it has put itself beyond good and evil, it need fear no limitation whatever. It was long claimed that technique was neutral. Today this is no longer a useful distinction. The power and autonomy of technique are so well secured that it, in its turn, has become the judge of what is moral, the creator of a new morality. Thus, it plays the role of creator of a new civilization as well. This morality— internal to technique— is assured of not having to suffer from technique. In any case, in respect to traditional morality, technique affirms itself as an independent power. Man alone is subject, it would seem, to moral judgment. We no longer live in that primitive epoch in which things were good or bad in themselves. Technique in itself is neither, and can therefore do what it will. It is truly autonomous.
 
-
+<endquote>
