@@ -5,7 +5,7 @@ date: August 11, 2018
 source: https://unevenearth.org/2018/08/the-social-ideology-of-the-motorcar/
 ---
 
-This 1973 essay on how cars have taken over our cities remains as relevant as ever
+This 1973 essay on how cars have taken over our cities remains as relevant as ever.
 
 ![Image: [Stuart Richards](https://www.flickr.com/photos/left-hand/1374893862/in/photolist-36uG3A-asNS7C-32bCi-cAAEmQ-cABaX3-sjfD59-4bMDLh-rX1VG-96kfdR-cAB69Q-enVWM-meLARw-cABihf-hLqh84-cABc1G-cAAFy3-4yCimR-cABfuw-cABeah-8wUqea-cABosm-cAAurY-cAAtGy-cAAvTS-8wUpur-cABk95-5Ds54t-69Mqxo-cABjfN-69He8t-cAAnBf-cAAGGQ-4tGBbH-8qJRmi-8vqrFr-cAAHhb-dbjio9-cAAyc3-dWUFFm-aEggU-cAAwJq-cAB4tU-66bMEw-cAABAY-dHSMR4-cAAmUw-cAAs5L-cAAyRj-cABzcU-7txTDF)](https://unevenearth.org/wp-content/uploads/2018/08/1374893862_2ea2ea7cfb_o-1024x680.jpg)
 

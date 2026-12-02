@@ -5,7 +5,7 @@ date: 1989
 source: https://www.amazon.ca/Feminism-Pressure-Politics-Angela-Miles/dp/0921689225
 ---
 
-### Margaret Benston
+### Words on the author
 
 Margaret Benston has a Ph. D. in Theoretical Chemistry specializing in Quantum Mechanics. She has a Joint Appointment in the Depts. of Computer Science and Women's Studies at Simon Fraser University in Vancouver and has been active in the women's movement for 14 years. Her publications include "The Political Economy of Women's Liberation," ground-breaking feminist theory that has since been widely translated. She is an active member of the Service, Office and Retail Workers Union of Canada and the Euphoniously Feminist Non-Performing Quintet, a group that teaches feminist, labour and anti-war songs to anyone willing to listen. She has an abiding ambition to develop a winter-hardy avocado which will grow in B.C. 
 
