@@ -8,7 +8,7 @@ translator: Axel Giboulot
 
 <quote>
 
-Regarding human intelligence,
+<lettrine>Regarding</lettrine> human intelligence,
 we have not sufficiently noticed that mechanical invention was originally at its core,
 that our social life revolves around the manufacture and use of artificial tools to this day,
 that the inventions which mark the road of progress have also set its direction.
