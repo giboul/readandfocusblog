@@ -22,7 +22,7 @@ The university arose around mutual aid societies (known as universitates scholar
 
 <quote>
 
-“Mondragon is jointly owned by its academic and administrative staff. To become a fully-fledged member, employees have to work there for at least two years, and then pay €12,000 (£10,300), which buys a slice of the university’s capital that can be withdrawn upon retirement. 
+Mondragon is jointly owned by its academic and administrative staff. To become a fully-fledged member, employees have to work there for at least two years, and then pay €12,000 (£10,300), which buys a slice of the university’s capital that can be withdrawn upon retirement. 
 
 However, it is unlikely that anyone employed by the university expects to earn enough to build a personal art collection or buy membership to an exclusive private members’ club: no one at Mondragon may earn more than three times the salary of the lowest-paid worker. 
 
