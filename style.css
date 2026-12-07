@@ -1,20 +1,20 @@
 @font-face {
   font-family: "Linux Libertine";
-  src: local("Linux Libertine O"), local("Linux Libertine"), url("fonts/LinLibertine_R.woff2") format("woff2");
+  src: local("Linux Libertine O"), local("Linux Libertine"), url("fonts/LinLibertine_R.otf") format("opentype");
   font-display: swap;
 }
 
 @font-face {
   font-family: "Linux Libertine";
   font-style: italic;
-  src: local("Linux Libertine O Italic"), local("Linux Libertine Italic"), url("fonts/LinLibertine_RI.woff2") format("woff2");
+  src: local("Linux Libertine O Italic"), local("Linux Libertine Italic"), url("fonts/LinLibertine_RI.otf") format("opentype");
   font-display: swap;
 }
 
 @font-face {
   font-family: "Linux Libertine";
   font-weight: bold;
-  src: local("Linux Libertine O Bold"), local("Linux Libertine Bold"), url("fonts/LinLibertine_RB.woff2") format("woff2");
+  src: local("Linux Libertine O Bold"), local("Linux Libertine Bold"), url("fonts/LinLibertine_RB.otf") format("opentype");
   font-display: swap;
 }
 
@@ -22,8 +22,13 @@
   font-family: "Linux Libertine";
   font-weight: bold;
   font-style: italic;
-  src: local("Linux Libertine O Bold Italic"), local("Linux Libertine Bold Italic"), url("fonts/LinLibertine_RBI.woff2") format("woff2");
+  src: local("Linux Libertine O Bold Italic"), local("Linux Libertine Bold Italic"), url("fonts/LinLibertine_RBI.otf") format("opentype");
   font-display: swap;
+}
+
+@font-face {
+  font-family: "Lettrine";
+  src: local("Linux Libertine Initials O"), url("fonts/LinLibertine_I.otf") format("opentype");
 }
 
 :root {
@@ -273,6 +278,21 @@ blockquote blockquote::after {
 blockquote blockquote {
   padding: 0 0 0 1em;
   border-left: 2px solid var(--line);
+}
+
+lettrine {
+  text-transform: uppercase;
+}
+
+/* ::first-letter needs a block: the paragraph, not the inline <lettrine>.
+   A three-line initial: its top at the capital height of the first line,
+   its foot on the baseline of the third. */
+p:has(> lettrine:first-child)::first-letter {
+  font-family: "Lettrine";
+  float: left;
+  font-size: 5.6em;
+  line-height: 0.8;
+  margin: 0.047em 0.027em 0 -0.071em;
 }
 
 hr {

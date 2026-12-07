@@ -47,11 +47,10 @@ $endif$
 
 % The typeface of the site: Linux Libertine (OpenType), with Biolinum as sans serif
 \usepackage{libertine}
-% The decorated initial that opens every article and each of its main sections:
-% pandoc/lettrine.lua writes \lettrine{R}{egarding} around their first word.
+% The initial that opens every article and each of its main sections, set in
+% Libertine Initials: pandoc/lettrine.lua writes \lettrine{R}{egarding} around their first word.
 \usepackage{lettrine}
-\input{Romantik.fd}
-\renewcommand{\LettrineFontHook}{\usefont{U}{Romantik}{xl}{n}}
+\renewcommand{\LettrineFontHook}{\libertineInitial}
 \setcounter{DefaultLines}{3}
 % The filter calls this after such a paragraph: one shorter than its
 % initial is padded with empty lines, or the initial would run into what follows.

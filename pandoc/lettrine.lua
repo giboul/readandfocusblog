@@ -1,6 +1,12 @@
 -- Pandoc filter for the PDFs: the first paragraph of an article, and of each of
--- its main sections, opens with a decorated initial, \lettrine{R}{egarding},
+-- its main sections, opens with a large initial, \lettrine{R}{egarding},
 -- and is followed by \lettrinepad (see pandoc/article.tex).
+
+-- The web pages mark their initials with <lettrine>Word</lettrine> (see style.css);
+-- here the tags are dropped and the rule above decides.
+function RawInline(raw)
+  if raw.format == "html" and raw.text:match("^</?lettrine>$") then return {} end
+end
 
 -- Quotation marks that may come before the initial: \lettrine[ante=“]{T}{he}.
 -- (pandoc reads a paragraph starting with ‘ as starting with ’, hence the last one)
@@ -16,7 +22,7 @@ local function decorate(para)
       break
     end
   end
-  local initial, rest = word:match("^(%a)(.*)$") -- unaccented letters only: Romantik has no others
+  local initial, rest = word:match("^(%a)(.*)$") -- unaccented letters only: Libertine Initials has hardly any others
   if not initial then return false end
   para.content[1] = pandoc.RawInline("latex", "\\lettrine" .. options .. "{" .. initial:upper() .. "}{")
   para.content:insert(2, pandoc.Str(rest))

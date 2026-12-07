@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      # pandoc builds the pages; with LaTeX it typesets the PDF version of every article (fonts-extra has Libertine and the Romantik initials).
+      # pandoc builds the pages; with LaTeX it typesets the PDF version of every article (fonts-extra has Libertine and its initials).
       - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends make pandoc texlive-xetex texlive-fonts-recommended texlive-fonts-extra texlive-fonts-extra-links lmodern
       - run: make
       - uses: actions/upload-pages-artifact@v3
