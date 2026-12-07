@@ -1,9 +1,36 @@
-@font-face { font-family: "Linux Libertine"; src: local("Linux Libertine O"), local("Linux Libertine"), url("fonts/LinLibertine_R.woff2") format("woff2"); font-display: swap; }
-@font-face { font-family: "Linux Libertine"; font-style: italic; src: local("Linux Libertine O Italic"), local("Linux Libertine Italic"), url("fonts/LinLibertine_RI.woff2") format("woff2"); font-display: swap; }
-@font-face { font-family: "Linux Libertine"; font-weight: bold; src: local("Linux Libertine O Bold"), local("Linux Libertine Bold"), url("fonts/LinLibertine_RB.woff2") format("woff2"); font-display: swap; }
-@font-face { font-family: "Linux Libertine"; font-weight: bold; font-style: italic; src: local("Linux Libertine O Bold Italic"), local("Linux Libertine Bold Italic"), url("fonts/LinLibertine_RBI.woff2") format("woff2"); font-display: swap; }
+@font-face {
+  font-family: "Linux Libertine";
+  src: local("Linux Libertine O"), local("Linux Libertine"), url("fonts/LinLibertine_R.otf") format("opentype");
+  font-display: swap;
+}
 
-/* Colours: change these to restyle the whole site */
+@font-face {
+  font-family: "Linux Libertine";
+  font-style: italic;
+  src: local("Linux Libertine O Italic"), local("Linux Libertine Italic"), url("fonts/LinLibertine_RI.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Linux Libertine";
+  font-weight: bold;
+  src: local("Linux Libertine O Bold"), local("Linux Libertine Bold"), url("fonts/LinLibertine_RB.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Linux Libertine";
+  font-weight: bold;
+  font-style: italic;
+  src: local("Linux Libertine O Bold Italic"), local("Linux Libertine Bold Italic"), url("fonts/LinLibertine_RBI.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lettrine";
+  src: local("Linux Libertine Initials O"), url("fonts/LinLibertine_I.otf") format("opentype");
+}
+
 :root {
   --bg: #f8f6f0;
   --text: #1e2622;
@@ -13,25 +40,46 @@
   --accent-soft: #e3eee7;
   color-scheme: light;
 }
+
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #141614; --text: #e8e6de; --muted: #9a9f98;
-    --line: #2c302c; --accent: #8ac5a5; --accent-soft: #233229; color-scheme: dark;
+    --bg: #141614;
+    --text: #e8e6de;
+    --muted: #9a9f98;
+    --line: #2c302c;
+    --accent: #8ac5a5;
+    --accent-soft: #233229;
+    color-scheme: dark;
   }
 }
+
 :root[data-theme="dark"] {
-  --bg: #141614; --text: #e8e6de; --muted: #9a9f98;
-  --line: #2c302c; --accent: #8ac5a5; --accent-soft: #233229; color-scheme: dark;
+  --bg: #141614;
+  --text: #e8e6de;
+  --muted: #9a9f98;
+  --line: #2c302c;
+  --accent: #8ac5a5;
+  --accent-soft: #233229;
+  color-scheme: dark;
 }
 
-*, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
 body {
   margin: 0 auto;
   padding: 0;
   min-height: 100vh;
   min-height: 100dvh;
-  display: flex; flex-direction: column; /* main grows, so the footer sits at the bottom on short pages */
+  display: flex;
+  flex-direction: column;
   width: min(100% - 32px, 720px);
   background: var(--bg);
   color: var(--text);
@@ -39,29 +87,220 @@ body {
   overflow-wrap: break-word;
 }
 
-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0; margin-bottom: 24px; }
-header a { color: var(--text); text-decoration: none; font-weight: bold; }
-.theme-toggle {
-  border: 0; background: none; color: var(--muted); cursor: pointer;
-  padding: 7px; border-radius: 999px; display: grid; place-items: center;
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px 0;
+  margin-bottom: 24px;
 }
-.theme-toggle:hover { color: var(--text); background: var(--accent-soft); }
 
-main { flex: 1; }
-footer { margin-top: 64px; padding: 20px 0 32px; border-top: 1px solid var(--line); text-align: center; }
+header a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: bold;
+}
 
-h1, h2, h3 { line-height: 1.2; font-weight: bold; margin: 2em 0 0.6em; }
-h1 { font-size: clamp(2rem, 5vw, 2.6rem); margin-top: 0; }
-h2 { font-size: 1.4rem; }
-h3 { font-size: 1.15rem; }
-a { color: var(--accent); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
-a:hover { text-decoration-thickness: 2px; }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
-.meta { color: var(--muted); font-size: 0.85em; }
-.meta a { color: inherit; }
-.list { list-style: none; padding: 0; }
-.list li { margin: 0.7em 0; }
-.list .meta { display: block; }
-img { max-width: 100%; height: auto; display: block; margin: 1.5em auto; border-radius: 10px; }
-blockquote { margin: 1.5em 0; padding-left: 1em; border-left: 2px solid var(--line); color: var(--muted); }
-hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
+.theme-toggle {
+  border: 0;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 7px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+}
+
+.theme-toggle:hover {
+  color: var(--text);
+  background: var(--accent-soft);
+}
+
+main {
+  flex: 1;
+}
+
+main p {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+footer {
+  margin-top: 64px;
+  padding: 20px 0 32px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  font-weight: bold;
+  margin: 2em 0 0.6em;
+}
+
+h2 {
+  text-align: center;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 0.85em;
+}
+
+.meta a {
+  color: inherit;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  margin: 0.7em 0;
+}
+
+.list .meta {
+  display: block;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1.5em auto;
+  border-radius: 10px;
+}
+
+quote,
+endquote {
+  display: block;
+  height: 1.7em;
+}
+
+endquote {
+  text-align: right;
+}
+
+quote::before,
+endquote::before,
+blockquote::before,
+blockquote::after {
+  content: "\201C";
+  font-size: 4em;
+  line-height: 1;
+  font-style: normal;
+  color: var(--accent);
+  opacity: 0.55;
+  pointer-events: none;
+  user-select: none;
+}
+
+endquote::before,
+blockquote::after {
+  content: "\201D";
+}
+
+blockquote {
+  margin: 1.5em 0;
+  padding: 0.1em 2.6em;
+  position: relative;
+  color: var(--text);
+  font-style: italic;
+}
+
+blockquote::before {
+  position: absolute;
+  left: 0;
+  top: -0.08em;
+}
+
+blockquote::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  height: 0.4em;
+}
+
+blockquote:has(.author)::after {
+  bottom: 0.51em;
+}
+
+blockquote> :first-child {
+  margin-top: 0;
+}
+
+blockquote> :last-child {
+  margin-bottom: 0;
+}
+
+/* Author of a quote: [Name]{.author} as the last paragraph of the quote */
+blockquote .author {
+  display: block;
+  margin-top: 0.6em;
+  font-style: normal;
+  font-size: 0.9em;
+  text-align: right;
+  color: var(--muted);
+}
+
+blockquote .author::before {
+  content: "\2014\00A0";
+}
+
+/* Nested quotes keep the indent but not a second pair of marks */
+blockquote blockquote::before,
+blockquote blockquote::after {
+  content: none;
+}
+
+blockquote blockquote {
+  padding: 0 0 0 1em;
+  border-left: 2px solid var(--line);
+}
+
+lettrine {
+  text-transform: uppercase;
+}
+
+/* ::first-letter needs a block: the paragraph, not the inline <lettrine>.
+   A three-line initial: its top at the capital height of the first line,
+   its foot on the baseline of the third. */
+p:has(> lettrine:first-child)::first-letter {
+  font-family: "Lettrine";
+  float: left;
+  font-size: 5.6em;
+  line-height: 0.8;
+  margin: 0.047em 0.027em 0 -0.071em;
+}
+
+/* .lettrine {
+  text-transform: uppercase;
+} TODO : try */
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 2em 0;
+}

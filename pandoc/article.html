@@ -1,0 +1,21 @@
+$-- An article, with a link to its PDF.
+<!doctype html>
+<html lang="en">
+
+${ head() }
+
+<body>
+${ header() }
+  <main>
+    <h1>$title$</h1>
+    <p class="meta">
+      $author$$if(date)$, $date$$endif$$if(place)$, $place$$endif$$if(translator)$ · translated by
+      $translator$$endif$$if(source)$ · <a href="$source$">source</a>$endif$
+      · <a href="$pdf$">PDF</a>
+    </p>
+    $body$
+  </main>
+${ footer() }
+</body>
+
+</html>

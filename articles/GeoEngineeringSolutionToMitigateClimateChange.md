@@ -5,6 +5,8 @@ date: 15.05.2026
 source: https://www.politico.com/news/2026/05/15/a-closely-guarded-plan-to-cool-earth-is-revealed-00920438
 ---
 
+### Notes
+
 Israeli-U.S. startup to spray millions of tons of sunlight-reflecting aerosols into the stratosphere.
 
 Some concerns:

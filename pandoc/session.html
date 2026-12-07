@@ -1,0 +1,18 @@
+$-- A session: its text, then its readings and links.
+<!doctype html>
+<html lang="en">
+
+${ head() }
+
+<body>
+${ header() }
+  <main>
+    <h1>$title$</h1>
+    <p class="meta">Session of $date$</p>
+    $body$
+${ lists() }
+  </main>
+${ footer() }
+</body>
+
+</html>
