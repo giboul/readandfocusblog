@@ -16,7 +16,7 @@ articles := $(filter-out articles/_%,$(wildcard articles/*.md))
 sessions := $(filter-out sessions/_%,$(wildcard sessions/*.md))
 html := $(OUT)/index.html $(patsubst %.md,$(OUT)/%.html,$(articles) $(sessions))
 pdf := $(patsubst %.md,$(OUT)/%.pdf,$(articles))
-static := $(addprefix $(OUT)/,style.css $(wildcard fonts/*))
+static := $(addprefix $(OUT)/,style.css $(wildcard fonts/*) favicon.png)
 
 all: html pdf
 html: $(html) $(static)
