@@ -5,7 +5,7 @@ date: 1907
 source: https://en.wikipedia.org/wiki/Deschooling_Society
 ---
 
-<quote>
+::: quote
 
 ## Ritualization of progress
 
@@ -35,4 +35,4 @@ The institutionalized values school instills are quantified ones. School initiat
 
 School pretends to break learning up into subject "matters," to build into the pupil a curriculum made of these prefabricated blocks, and to gauge the result on an international scale. People who submit to the standard of others for the measure of their own personal growth soon apply the same ruler to themselves. They no longer have to be put in their place, but put themselves into their assigned slots, squeeze themselves into the niche which they have been taught to seek, and, in the very process, put their fellows into their places, too, until everybody and everything fits.  
 
-<endquote>
+:::

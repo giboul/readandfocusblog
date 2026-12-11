@@ -6,11 +6,11 @@ title: "Role of Universities in the society: Study cases"
 
 <https://en.wikipedia.org/wiki/University_of_Bologna>
 
-<quote>
+::: quote
 
 The university arose around mutual aid societies (known as universitates scholarium) of foreign students called "nations" (as they were grouped by nationality) for protection against city laws which imposed collective punishment on foreigners for the crimes and debts of their countrymen. These students then hired scholars from the city's pre-existing lay and ecclesiastical schools to teach them subjects such as liberal arts, notarial law, theology, and ars dictaminis (scrivenery).[17] The lectures were given in informal schools called scholae. In time the various universitates scholarium decided to form a larger association, or Studium—thus, the university. The Studium grew to have a strong position of collective bargaining with the city, since by then it derived significant revenue through visiting foreign students, who would depart if they were not well treated. The foreign students in Bologna received greater rights, and collective punishment was ended. There was also collective bargaining with the scholars who served as professors at the university. By the initiation or threat of a student strike, the students could enforce their demands as to the content of courses and the pay professors would receive. University professors were hired, fired, and had their pay determined by an elected council of two representatives from every student "nation" which governed the institution, with the most important decisions requiring a majority vote from all the students to ratify. The professors could also be fined if they failed to finish classes on time, or complete course material by the end of the semester. A student committee, the "Denouncers of Professors", kept tabs on them and reported any misbehavior. Professors themselves were not powerless, however, forming collegia doctorum (professors' committees) in each faculty, and securing the rights to set examination fees and degree requirements. Eventually, the city ended this arrangement, paying professors from tax revenues and making it a chartered public university.
 
-<endquote>
+:::
 
 ## Deep Springs College, California, since 1917
 
@@ -20,7 +20,7 @@ The university arose around mutual aid societies (known as universitates scholar
 
 <https://www.timeshighereducation.com/features/inside-a-cooperative-university/2006776.article>
 
-<quote>
+::: quote
 
 Mondragon is jointly owned by its academic and administrative staff. To become a fully-fledged member, employees have to work there for at least two years, and then pay €12,000 (£10,300), which buys a slice of the university’s capital that can be withdrawn upon retirement. 
 
@@ -86,4 +86,4 @@ In 2011, three academics – Rebecca Boden of the University of Roehampton, Davy
 
 Mondragon rejects the idea of private profit-making, and yet academics are perpetually concerned with bringing in income. Earnings are relatively equal, but fluctuate with financial performance. Governance is highly democratic, but allows for an unprecedented degree of influence from businesses and students. It may be an alternative to the state-funded public university – but is it worth it? 
 
-<endquote>
+:::

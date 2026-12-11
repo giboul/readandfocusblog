@@ -193,18 +193,33 @@ img {
   border-radius: 10px;
 }
 
-quote,
-endquote {
+/* A long quoted passage: ::: quote ... ::: with an opening mark on its own
+   line above and a closing mark on its own line below, against the right edge. */
+.quote::before,
+.quote::after {
   display: block;
-  height: 1.7em;
+  height: 0.425em; /* 1.7em of the text, at the marks' 4em size */
 }
 
-endquote {
+.quote::after {
   text-align: right;
 }
 
-quote::before,
-endquote::before,
+/* Where the page has margins wide enough for them, the marks also move out
+   sideways: the opening one above and left of the text, the closing one below
+   and right of it, framing the passage at its corners. */
+@media (min-width: 860px) {
+  .quote::before {
+    margin-left: -0.5em;
+  }
+
+  .quote::after {
+    margin-right: -0.5em;
+  }
+}
+
+.quote::before,
+.quote::after,
 blockquote::before,
 blockquote::after {
   content: "\201C";
@@ -217,7 +232,7 @@ blockquote::after {
   user-select: none;
 }
 
-endquote::before,
+.quote::after,
 blockquote::after {
   content: "\201D";
 }
@@ -278,6 +293,29 @@ blockquote blockquote::after {
 blockquote blockquote {
   padding: 0 0 0 1em;
   border-left: 2px solid var(--line);
+}
+
+/* Dialogue: ::: answer ... ::: is the other speaker's line, set against the
+   right edge, opposite the quotes. Like a message, the box shrinks to its
+   text and sits on the right, so even a short line ends at the right edge. */
+.answer {
+  width: fit-content;
+  max-width: 85%;
+  margin: 1.5em 0 1.5em auto;
+}
+
+/* Justified like the rest of the text, but the last line (or the only one)
+   ends at the right, as in the PDFs */
+.answer p {
+  text-align-last: right;
+}
+
+.answer> :first-child {
+  margin-top: 0;
+}
+
+.answer> :last-child {
+  margin-bottom: 0;
 }
 
 lettrine {

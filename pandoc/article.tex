@@ -52,12 +52,37 @@ $endif$
 \usepackage{lettrine}
 \renewcommand{\LettrineFontHook}{\libertineInitial}
 \setcounter{DefaultLines}{3}
+% All the lines beside the initial start at the same distance from it (the
+% package shifts those after the first by 0.5em)
+\setlength{\DefaultFindent}{0.1em}
+\setlength{\DefaultNindent}{0.1em}
 % The filter calls this after such a paragraph: one shorter than its
 % initial is padded with empty lines, or the initial would run into what follows.
 \newcommand{\lettrinepad}{%
   \ifnum\prevgraf<\value{DefaultLines}%
     \vspace{\numexpr\value{DefaultLines}-\prevgraf\relax\baselineskip}%
   \fi}
+
+% The accent colour of the site (style.css)
+\definecolor{accent}{HTML}{3B7A5C}
+
+% ::: quote in the articles (see pandoc/lettrine.lua): a long quoted passage,
+% framed at its corners by large marks, in the margins, above and below it.
+\newcommand{\quotemark}[1]{{\fontsize{40}{40}\selectfont\color{accent!55}#1}}
+\newenvironment{quotemarks}
+  {\par\noindent\llap{\smash{\raisebox{-0.62\height}{\quotemark{“}}}\kern0.15em}\par}
+  {\par\noindent\hfill\rlap{\kern0.15em\smash{\raisebox{-0.62\height}{\quotemark{”}}}}\par}
+
+% ::: answer: the other speaker of a dialogue, set against the right edge,
+% like a message.
+\newenvironment{answer}
+  {\par\addvspace{0.5\baselineskip}%
+   % Justified, but the last line ends at the right: in a full line the fil
+   % stretches of \leftskip and \rightskip cancel out, in the last one that of
+   % \parfillskip is left over, and pushes it right.
+   \leftskip = 0.15\linewidth plus 1fil \rightskip = 0pt plus -1fil
+   \parfillskip = 0pt plus 1fil\relax}
+  {\par\addvspace{0.5\baselineskip}}
 
 \title{$title$}
 \author{$for(author)$$author$$sep$ \and $endfor$}
